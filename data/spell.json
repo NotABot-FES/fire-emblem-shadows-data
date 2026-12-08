@@ -79,6 +79,7 @@
     "cast": {
       "kind": "NORMAL",
       "cooldown": 5,
+      "countdown": 2,
       "shape": "1_TILE",
       "effects": [
         {
