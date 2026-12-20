@@ -1,0 +1,92 @@
+[
+  {
+    "id": "LYN",
+    "startDate": "2025-09-25",
+    "durationDays": 33,
+    "shadowsWebsiteTopicId": 104
+  },
+  {
+    "id": "CORRIN",
+    "startDate": "2025-10-28",
+    "durationDays": 29,
+    "shadowsWebsiteTopicId": 116
+  },
+  {
+    "id": "VERONICA",
+    "startDate": "2025-11-26",
+    "durationDays": 31,
+    "shadowsWebsiteTopicId": 136
+  },
+  {
+    "id": "IKE",
+    "startDate": "2025-12-27",
+    "durationDays": 31,
+    "shadowsWebsiteTopicId": 151
+  },
+  {
+    "id": "EDELGARD",
+    "startDate": "2026-01-27",
+    "durationDays": 30,
+    "shadowsWebsiteTopicId": 168
+  },
+  {
+    "id": "EPHRAIM",
+    "startDate": "2026-02-26",
+    "durationDays": 29,
+    "shadowsWebsiteTopicId": 180
+  },
+  {
+    "id": "YUNAKA",
+    "startDate": "2026-03-27",
+    "durationDays": 32,
+    "shadowsWebsiteTopicId": 198
+  },
+  {
+    "id": "ROBIN",
+    "startDate": "2026-04-28",
+    "durationDays": 30,
+    "shadowsWebsiteTopicId": 216
+  },
+  {
+    "id": "CLAUDE",
+    "startDate": "2026-05-28",
+    "durationDays": 29,
+    "shadowsWebsiteTopicId": 227
+  },
+  {
+    "id": "TIKI",
+    "startDate": "2026-06-26",
+    "durationDays": 32,
+    "shadowsWebsiteTopicId": 239
+  },
+  {
+    "id": "CELICA",
+    "startDate": "2026-07-28",
+    "durationDays": 31,
+    "shadowsWebsiteTopicId": 259
+  },
+  {
+    "id": "ROY",
+    "startDate": "2026-08-28",
+    "durationDays": 28,
+    "shadowsWebsiteTopicId": 273
+  },
+  {
+    "id": "DIETRICH",
+    "startDate": "2026-09-25",
+    "durationDays": 33,
+    "shadowsWebsiteTopicId": 296
+  },
+  {
+    "id": "BERNADETTA",
+    "startDate": "2026-10-28",
+    "durationDays": 30,
+    "shadowsWebsiteTopicId": 325
+  },
+  {
+    "id": "JULIA",
+    "startDate": "2026-11-27",
+    "durationDays": 28,
+    "shadowsWebsiteTopicId": 343
+  }
+]
