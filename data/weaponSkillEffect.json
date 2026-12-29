@@ -76,6 +76,14 @@
     "description": "Take 30% less weapon damage from foes with a range of 1."
   },
   {
+    "id": "WEAPON_DAMAGE_REDUCTION_FROM_RANGE_2_30",
+    "description": "Take 30% less weapon damage from foes with a range of 2."
+  },
+  {
+    "id": "ON_WEAPON_ATTACK_HEAL_50_PERCENT_ATK",
+    "description": "On attack, heal 50% of Atk to unit."
+  },
+  {
     "id": "ON_WEAPON_KILL_MAGIC_DAMAGE_REDUCTION_40_1T",
     "description": "After defeating a foe with a weapon attack, grant \"take 40% less magic damage\" (1 turn) to unit."
   },

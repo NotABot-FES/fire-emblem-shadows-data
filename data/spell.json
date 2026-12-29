@@ -2660,39 +2660,75 @@
     "role": "EX",
     "uses": null,
     "cast": {
-      "kind": "NORMAL",
-      "cooldown": 9,
-      "shape": "2X2_SQUARE",
-      "effects": [
-        {
-          "kind": "DAMAGE",
-          "amount": {
-            "base": 50,
-            "unit": {
-              "kind": "FIXED"
-            }
-          },
-          "color": "GREEN",
-          "target": "ANY"
-        },
-        {
-          "kind": "STATUS",
-          "effect": {
-            "kind": "STAT",
-            "statChange": "INCREASE",
-            "amount": {
-              "base": 20,
-              "unit": {
-                "kind": "PERCENT",
-                "stat": "COLOR_AFFINITY"
+      "kind": "FORM_BASED",
+      "light": {
+        "cooldown": 7,
+        "shape": "2X2_SQUARE",
+        "effects": [
+          {
+            "kind": "STATUS",
+            "effect": {
+              "kind": "STAT",
+              "statChange": "SET",
+              "amount": {
+                "base": 40,
+                "unit": {
+                  "kind": "PERCENT",
+                  "stat": "COLOR_AFFINITY"
+                },
+                "scalingStrategyOverride": "NONE"
               },
-              "scalingStrategyOverride": "NONE"
+              "stat": "COLOR_AFFINITY"
             },
-            "stat": "COLOR_AFFINITY"
+            "target": "ANY"
           },
-          "target": "ANY"
-        }
-      ]
+          {
+            "kind": "DAMAGE",
+            "amount": {
+              "base": 50,
+              "unit": {
+                "kind": "FIXED"
+              }
+            },
+            "color": "GREEN",
+            "target": "ANY"
+          }
+        ]
+      },
+      "shadow": {
+        "cooldown": 5,
+        "shape": "2X2_SQUARE",
+        "effects": [
+          {
+            "kind": "STATUS",
+            "effect": {
+              "kind": "STAT",
+              "statChange": "SET",
+              "amount": {
+                "base": 40,
+                "unit": {
+                  "kind": "PERCENT",
+                  "stat": "COLOR_AFFINITY"
+                },
+                "scalingStrategyOverride": "NONE"
+              },
+              "stat": "COLOR_AFFINITY"
+            },
+            "target": "ANY"
+          },
+          {
+            "kind": "DAMAGE",
+            "amount": {
+              "base": 50,
+              "unit": {
+                "kind": "FIXED"
+              }
+            },
+            "color": "GREEN",
+            "target": "ANY"
+          }
+        ]
+      }
     }
   },
   {
@@ -3612,9 +3648,9 @@
           "kind": "STATUS",
           "effect": {
             "kind": "STAT",
-            "statChange": "DECREASE",
+            "statChange": "SET",
             "amount": {
-              "base": 20,
+              "base": 0,
               "unit": {
                 "kind": "PERCENT",
                 "stat": "COLOR_AFFINITY"
@@ -6252,6 +6288,186 @@
             "scalingStrategyOverride": "ADDITIVE_FIXED_5"
           },
           "color": "GREEN",
+          "target": "ANY"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TWIN_LANCE_FIGHTER_EX",
+    "name": "Twin Lance Fighter EX",
+    "disciple": "VEYLE",
+    "role": "EX",
+    "uses": 2,
+    "cast": {
+      "kind": "FORM_BASED",
+      "light": {
+        "cooldown": 1,
+        "shape": "1_TILE",
+        "effects": [
+          {
+            "kind": "SUMMON",
+            "movementType": "INFANTRY",
+            "weaponType": "LANCE",
+            "hp": {
+              "base": 65
+            },
+            "atk": {
+              "base": 50
+            },
+            "target": "ANY"
+          }
+        ]
+      },
+      "shadow": {
+        "cooldown": 1,
+        "shape": "1_TILE",
+        "effects": [
+          {
+            "kind": "SUMMON",
+            "movementType": "INFANTRY",
+            "weaponType": "LANCE",
+            "hp": {
+              "base": 100
+            },
+            "atk": {
+              "base": 70
+            },
+            "target": "ANY"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "TRILEMMA_THUNDER_PLUS_STONE",
+    "name": "Trilemma Thunder + Stone",
+    "disciple": "VEYLE",
+    "role": "LIGHT",
+    "uses": null,
+    "onlyFor": [
+      "weaponType",
+      "STONE"
+    ],
+    "cast": {
+      "kind": "NORMAL",
+      "cooldown": 4,
+      "shape": "1_TILE",
+      "effects": [
+        {
+          "kind": "STATUS",
+          "effect": {
+            "kind": "STAT",
+            "statChange": "SET",
+            "duration": 1,
+            "amount": {
+              "base": 30,
+              "unit": {
+                "kind": "PERCENT",
+                "stat": "COLOR_AFFINITY"
+              },
+              "scalingStrategyOverride": "NONE"
+            },
+            "stat": "COLOR_AFFINITY"
+          },
+          "target": "ANY"
+        },
+        {
+          "kind": "DAMAGE",
+          "amount": {
+            "base": 45,
+            "unit": {
+              "kind": "FIXED"
+            }
+          },
+          "color": "BLUE",
+          "target": "ANY"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TWIN_DARK_STAFF_FLIER",
+    "name": "Twin Dark Staff Flier",
+    "disciple": "VEYLE",
+    "role": "SHADOW",
+    "uses": 2,
+    "cast": {
+      "kind": "NORMAL",
+      "cooldown": 1,
+      "shape": "1_TILE",
+      "effects": [
+        {
+          "kind": "SUMMON",
+          "movementType": "FLYING",
+          "weaponType": "STAFF",
+          "hp": {
+            "base": 80
+          },
+          "atk": {
+            "base": 50
+          },
+          "target": "ANY"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CROSS_MINION_GUARD_PLUS_STONE",
+    "name": "Cross Minion Guard + Stone",
+    "disciple": "VEYLE",
+    "role": "SHADOW",
+    "uses": null,
+    "onlyFor": [
+      "weaponType",
+      "STONE"
+    ],
+    "onlyInRoom": "MOON",
+    "cast": {
+      "kind": "NORMAL",
+      "cooldown": 1,
+      "shape": "3X3_CROSS",
+      "effects": [
+        {
+          "kind": "STATUS",
+          "effect": {
+            "kind": "STAT",
+            "statChange": "DECREASE",
+            "duration": 3,
+            "amount": {
+              "base": 30,
+              "unit": {
+                "kind": "PERCENT",
+                "stat": "RECEIVED_SPELL_DAMAGE"
+              }
+            },
+            "stat": "RECEIVED_SPELL_DAMAGE",
+            "onlyFor": {
+              "property": "kind",
+              "unitKind": "MINION"
+            }
+          },
+          "target": "ANY"
+        },
+        {
+          "kind": "STATUS",
+          "effect": {
+            "kind": "STAT",
+            "statChange": "DECREASE",
+            "duration": 3,
+            "amount": {
+              "base": 30,
+              "unit": {
+                "kind": "PERCENT",
+                "stat": "RECEIVED_WEAPON_DAMAGE"
+              }
+            },
+            "stat": "RECEIVED_WEAPON_DAMAGE",
+            "onlyFor": {
+              "property": "kind",
+              "unitKind": "MINION"
+            }
+          },
           "target": "ANY"
         }
       ]

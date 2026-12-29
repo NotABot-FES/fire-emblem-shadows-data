@@ -460,6 +460,16 @@
     "uniqueSkill": "NIGHTMARE_S_END"
   },
   {
+    "id": "SPLIT_STONE_PLUS",
+    "name": "Split Stone +",
+    "weaponType": "STONE",
+    "level": 8,
+    "hp": 6,
+    "atk": 35,
+    "freeSkillSlots": 3,
+    "uniqueSkill": "FELL_PROTECTION"
+  },
+  {
     "id": "ROYAL_SWORD",
     "name": "Royal Sword",
     "weaponType": "SWORD",
@@ -520,16 +530,6 @@
     "uniqueSkill": "HEIR_OF_FLAME"
   },
   {
-    "id": "RESOLUTE_SWORD",
-    "name": "Resolute Sword",
-    "weaponType": "SWORD",
-    "level": 7,
-    "hp": 6,
-    "atk": 30,
-    "freeSkillSlots": 3,
-    "uniqueSkill": "BATTLE_FERVOR"
-  },
-  {
     "id": "ANSWERER",
     "name": "Answerer",
     "weaponType": "SWORD",
@@ -558,6 +558,25 @@
     "atk": 30,
     "freeSkillSlots": 3,
     "uniqueSkill": "STORMY_CROSSING"
+  },
+  {
+    "id": "RESOLUTE_SWORD",
+    "name": "Resolute Sword",
+    "weaponType": "SWORD",
+    "level": 7,
+    "hp": 6,
+    "atk": 30,
+    "freeSkillSlots": 3,
+    "uniqueSkill": "BATTLE_FERVOR"
+  },
+  {
+    "id": "GAMBIT_SWORD",
+    "name": "Gambit Sword",
+    "weaponType": "SWORD",
+    "level": 7,
+    "hp": 6,
+    "atk": 30,
+    "freeSkillSlots": 4
   },
   {
     "id": "SHIELD_LANCE",
@@ -718,6 +737,16 @@
     "atk": 30,
     "freeSkillSlots": 3,
     "uniqueSkill": "BATTLE_FERVOR"
+  },
+  {
+    "id": "WARDING_CLAWS",
+    "name": "Warding Claws",
+    "weaponType": "CLAWS",
+    "level": 7,
+    "hp": 6,
+    "atk": 30,
+    "freeSkillSlots": 3,
+    "uniqueSkill": "MAGIC_AND_ARROW_GUARD"
   },
   {
     "id": "IVORY_TOME",
@@ -1017,6 +1046,16 @@
     "uniqueSkill": "NIGHTMARE_S_END"
   },
   {
+    "id": "SPLIT_STONE",
+    "name": "Split Stone",
+    "weaponType": "STONE",
+    "level": 7,
+    "hp": 6,
+    "atk": 30,
+    "freeSkillSlots": 3,
+    "uniqueSkill": "FELL_PROTECTION"
+  },
+  {
     "id": "RESOLUTE_STONE",
     "name": "Resolute Stone",
     "weaponType": "STONE",
@@ -1065,6 +1104,16 @@
     "atk": 30,
     "freeSkillSlots": 3,
     "uniqueSkill": "FOX_S_TRICKERY"
+  },
+  {
+    "id": "LUCKY_MALLET",
+    "name": "Lucky Mallet",
+    "weaponType": "AXE",
+    "level": 6,
+    "hp": 5,
+    "atk": 30,
+    "freeSkillSlots": 3,
+    "uniqueSkill": "INTO_THE_FIRE"
   },
   {
     "id": "SILVER_SWORD",
@@ -1438,6 +1487,15 @@
     "id": "BOUQUET_SWORD",
     "name": "Bouquet Sword",
     "weaponType": "SWORD",
+    "level": 4,
+    "hp": 5,
+    "atk": 20,
+    "freeSkillSlots": 3
+  },
+  {
+    "id": "PINWHEEL_STAFF",
+    "name": "Pinwheel Staff",
+    "weaponType": "STAFF",
     "level": 4,
     "hp": 5,
     "atk": 20,
