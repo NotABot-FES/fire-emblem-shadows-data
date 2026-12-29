@@ -210,6 +210,11 @@
     "effect": "WEAPON_DAMAGE_VS_STONE_40"
   },
   {
+    "id": "FELL_PROTECTION",
+    "name": "Fell Protection",
+    "effect": "ON_WEAPON_ATTACK_HEAL_50_PERCENT_ATK"
+  },
+  {
     "id": "RIDER_BANE_1",
     "name": "Rider Bane 1",
     "effect": "WEAPON_DAMAGE_VS_CAVALRY_30"
@@ -283,5 +288,10 @@
     "id": "UNYIELDING_SEAWALL",
     "name": "Unyielding Seawall",
     "effect": "WEAPON_DAMAGE_REDUCTION_FROM_MONSTER_20"
+  },
+  {
+    "id": "MAGIC_AND_ARROW_GUARD",
+    "name": "Magic & Arrow Guard",
+    "effect": "WEAPON_DAMAGE_REDUCTION_FROM_RANGE_2_30"
   }
 ]

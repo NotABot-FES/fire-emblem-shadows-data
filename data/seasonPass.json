@@ -89,5 +89,11 @@
     "startDate": "2026-11-27",
     "durationDays": 28,
     "shadowsWebsiteTopicId": 343
+  },
+  {
+    "id": "VEYLE",
+    "startDate": "2026-12-25",
+    "durationDays": 33,
+    "shadowsWebsiteTopicId": 361
   }
 ]

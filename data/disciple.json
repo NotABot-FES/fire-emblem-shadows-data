@@ -458,5 +458,15 @@
     "weaponType": "AXE",
     "prfWeapon": "SECOND_S_AXE_PLUS",
     "shadowMusic": "BETRAYAL_AN_ISLAND_APART"
+  },
+  {
+    "id": "VEYLE",
+    "name": "Veyle",
+    "epithet": "Split Dragon",
+    "description": "A mysterious wandering disciple of shadow. Two clashing inner selves make her behavior unpredictable.",
+    "movementType": "INFANTRY",
+    "weaponType": "STONE",
+    "prfWeapon": "SPLIT_STONE_PLUS",
+    "shadowMusic": "BETRAYAL_ENGAGE"
   }
 ]
